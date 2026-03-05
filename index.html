@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Sistemas Numéricos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor.</h1>
+
+        <label for="inputValue">Ingresa el valor a convertir</label>
+        <input type="text" id="inputValue" placeholder="Ej: 100 o 1010">
+
+        <label for="baseOrigen">Sistema de origen:</label>
+        <select id="baseOrigen">
+            <option value="10">Decimal</option>
+            <option value="2">Binario</option>
+            <option value="8">Octal</option>
+            <option value="16">Hexadecimal</option>
+        </select> <div class="results">
+            <p>Decimal: <span id="resDecimal">-</span></p>
+            <p>Binario: <span id="resBinario">-</span></p>
+            <p>Octal: <span id="resOctal">-</span></p>
+            <p>Hexadecimal: <span id="resHexa">-</span></p> </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
